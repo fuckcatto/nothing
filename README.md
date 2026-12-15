@@ -1,6 +1,4 @@
-# nothing.
-
-Make it something.
+<img src="docs/readme/cover.svg" width="100%" alt="nothing. — Make it something. Concept dock illustration">
 
 <p align="center"><a href="#what-is-nothing"><b>Concept</b></a> · <a href="#planned-launch-catalog">Launch catalog</a> · <a href="#development-status">Status</a> · <a href="https://github.com/fuckcatto/nothing/issues">Feedback</a></p>
 

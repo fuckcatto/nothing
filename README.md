@@ -1,34 +1,28 @@
-<img src="docs/readme/cover.svg" width="100%" alt="nothing. — Make it something. Concept dock illustration">
+<img src="docs/readme/cover.svg" width="100%" alt="nothing. project illustration">
 
-<p align="center"><a href="#what-is-nothing"><b>Concept</b></a> · <a href="#planned-launch-catalog">Launch catalog</a> · <a href="#development-status">Status</a> · <a href="https://github.com/fuckcatto/nothing/issues">Feedback</a></p>
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED · CONTRIBUTIONS PLANNED — Proprietary platform · community project uploads planned">
 
-## What is nothing?
+<p><a href="#overview"><img src="docs/readme/action-0.svg" width="180" alt="Concept"></a> <a href="#community-projects"><img src="docs/readme/action-1.svg" width="180" alt="Project uploads"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Project rules"></a></p>
 
-A planned minimal, modular desktop platform for finding, organizing and extending the tools you use. Start with a quiet workspace; add only what you need.
+## Overview
 
-## Planned launch catalog
+A minimal modular desktop platform. Start with a quiet workspace, then make it something.
 
-| Extension | Purpose |
-|---|---|
-| Clipboard | Clipboard history and quick access |
-| Notes | Lightweight notes |
-| Shelf | Quick-access workspace |
-| Spotify | Optional music integration |
-| Discord | Optional communication integration |
-| Themes | Customize the appearance |
+## Community projects
 
-<details><summary>Design principles</summary>
+Community uploads are part of the planned marketplace, not an open-source license. There is no upload system in this repository yet.
 
-- Optional extensions rather than a preloaded collection.
-- A consistent, minimal interface.
-- Smooth transitions between dock, search and floating controls.
-- Local-first settings, with optional account features planned.
+<details><summary>Planned launch catalog</summary>
 
-The catalog and interface are design targets, not released features. Third-party integrations must follow the relevant platform requirements.
+Clipboard · Notes · Shelf · Spotify integration · Discord integration · Themes
+
+The extensions and interface are design targets, not released features.
 
 </details>
 
-## Development status
+## Project rules
 
-**Pre-release · concept and planning.** There is no downloadable application in this repository yet. The illustration depicts a design direction, not a working build.
+- The platform and its source are closed; no public use or redistribution without permission.
+- Community creators may submit their own compatible projects through the intended submission system once it exists.
+- Submitting your project does not grant access to or ownership of the Nothing platform. Only submit material you have rights to.
 
